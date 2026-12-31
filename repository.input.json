@@ -1,0 +1,16 @@
+{
+  "repository": {
+    "id": "io.github.n4nd0ml.tizemulator-beta",
+    "name": "N4ND0ML's Tizen apps",
+    "maintainer": "N4ND0ML",
+    "homepage": "https://github.com/N4ND0ML/TizEmulator-BETA"
+  },
+  "providers": [
+    {
+      "id": "tizemulator",
+      "category": "games",
+      "url": "N4ND0ML/Tizemulator",
+      "source_url": "https://github.com/N4ND0ML/Tizemulator"
+    }
+  ]
+}
